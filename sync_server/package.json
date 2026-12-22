@@ -1,0 +1,12 @@
+{
+  "name": "product-ledger-sync-server",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node reference_server.mjs"
+  }
+}
